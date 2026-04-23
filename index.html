@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            background-color: #0d0d12;
+            color: white;
+            font-family: sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(4, 200px);
+            grid-template-rows: 150px 150px 200px 80px;
+            gap: 15px;
+            grid-template-areas: 
+                "box1 main main box3"
+                "box1 main main box4"
+                "box5 box6 box7 box8"
+                "box9 box6 box7 box8";
+            position: relative;
+        }
+
+        .card {
+            background-color: #16161e;
+            border-radius: 20px;
+            padding: 20px;
+            border: 1px solid #222;
+        }
+
+        .item1 { grid-area: box1; display: flex; flex-direction: column; justify-content: space-between; }
+        
+        .item2 { 
+            grid-area: main; 
+            background: linear-gradient(#3b24a3, #16161e);
+            text-align: center;
+        }
+
+        .item3 { grid-area: box3; display: flex; justify-content: center; align-items: center; }
+        .item4 { grid-area: box4; text-align: center; }
+        .item5 { grid-area: box5; }
+        
+        .item6 { grid-area: box6; padding-top: 60px; }
+        .item7 { grid-area: box7; padding-top: 60px; }
+        
+        .item8 { grid-area: box8; }
+        
+        .item9 { 
+            grid-area: box9; 
+            background-color: #6c47ff; 
+            color: white; 
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .big-circle {
+            position: absolute;
+            top: 315px; 
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 140px;
+            height: 140px;
+            background-color: #0d0d12;
+            border-radius: 50%;
+            z-index: 10;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .small-circle {
+            width: 110px;
+            height: 110px;
+            background: radial-gradient(circle, #ff8a00, #7b57ff);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1, h2, h3 { margin: 10px 0; }
+        p { color: #888; font-size: 14px; }
+        i { font-size: 20px; margin-bottom: 10px; }
+
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <div class="big-circle">
+        <div class="small-circle">
+            <i class="fa-solid fa-wand-magic-sparkles" style="color: white; margin:0;"></i>
+        </div>
+    </div>
+
+    <div class="card item1">
+        <i class="fa-solid fa-bolt" style="color: #6c47ff;"></i>
+        <h3>Effortless Prompt Perfection</h3>
+        <p>14 days trial</p>
+    </div>
+
+    <div class="card item2">
+        <p>✨ PromptPal</p>
+        <h1>Your AI Prompt Companion</h1>
+    </div>
+
+    <div class="card item3">
+        <div style="width: 40px; height: 20px; background: #333; border-radius: 10px; position:relative ">
+            <div style="width: 15px; height: 15px; background: #6e3d1c; border-radius: 50%; position: absolute; top: 2px; left: 2px;"></div>
+        </div>
+    </div>
+
+    <div class="card item4">
+        <h2>25M</h2>
+        <p>created prompts</p>
+    </div>
+
+    <div class="card item5">
+        <h2>12K</h2>
+        <p>happy users</p>
+    </div>
+
+    <div class="card item6">
+        <i class="fa-solid fa-code-branch" style="color: orange;"></i>
+        <h3>Branching paths</h3>
+        <p>Explore directions.</p>
+    </div>
+
+    <div class="card item7">
+        <i class="fa-solid fa-tags" style="color: #6c47ff;"></i>
+        <h3>Keyword enhancer</h3>
+        <p>Boost precision.</p>
+    </div>
+
+    <div class="card item8">
+        <h3>Prompt templates</h3>
+        <p>Use pre-made templates.</p>
+    </div>
+
+    <button class="card item9">
+        <i class="fa-solid fa-wand-sparkles" style="color: white; font-size: 14px;"></i> Generate
+    </button>
+
+</div>
+
+</body>
+</html>
